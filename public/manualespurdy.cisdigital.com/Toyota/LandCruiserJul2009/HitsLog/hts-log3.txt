@@ -1,0 +1,35 @@
+HTTrack3.49-2 launched on Fri, 18 Feb 2022 02:50:08 at http://localhost/HarvestLinks161.html +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.tiff +*.bmp +*.pcx +*.ddf +*.zip +*.tar +*.tgz +*.gz +*.rar +*.z +*.exe +*.7z +*.ace +*.RAR +*.bz2 +*.lzh +*.sit +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.divx +*.mp4 +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv +*.ogg +*.flac +*.asm +*.bin +*.smd +.gen +.md +*.h +*.cpp +*.c +*.hpp +*.inc +*.iso +*.cue +*.pdf +*.imageshack.us/* +https://manualespurdy.cisdigital.com/*
+(E:\ToyotaManuals\httrack.exe http://localhost/HarvestLinks161.html -%N0 -C0 -O E:\ToyotaManuals\Apache24\htdocs,E:\ToyotaManuals\Apache24\htdocs\Cache\Cache161 -c32 -#L0 -%! -A0 -%c0 -r2000000000 -s0 -%k -n -R8 -%v -q -F "Mozilla /5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/33.0.1750.117 Safari/537.36" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.tiff +*.bmp +*.pcx +*.ddf +*.zip +*.tar +*.tgz +*.gz +*.rar +*.z +*.exe +*.7z +*.ace +*.RAR +*.bz2 +*.lzh +*.sit +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.divx +*.mp4 +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv +*.ogg +*.flac +*.asm +*.bin +*.smd +.gen +.md +*.h +*.cpp +*.c +*.hpp +*.inc +*.iso +*.cue +*.pdf +*.imageshack.us/* +https://manualespurdy.cisdigital.com/* )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+02:50:08	Warning: 	* security warning: !!! BYPASSING SECURITY LIMITS - MONITOR THIS SESSION WITH EXTREME CARE !!!
+02:50:08	Warning: 	HTML file (381006 bytes) retransferred due to lack of cache: localhost/HarvestLinks161.html
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/index-overall.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/loads/ps_capacity_print_frame.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/loads/ps_name_print_frame.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/system/outline-button.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/menu/overall/index.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/menu/gp/title/title.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/menu/ps/title/title.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/loads/ps_name.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/loads/ps_capacity.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/index_repair.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list_repair.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/header_sleeve.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/frame_sleeve.html (from localhost/HarvestLinks161.html)
+02:50:15	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/list_sleeve.html (from localhost/HarvestLinks161.html)
+02:50:16	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/header_sealing.html (from localhost/HarvestLinks161.html)
+02:50:16	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/frame_sealing.html (from localhost/HarvestLinks161.html)
+02:50:16	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/list_sealing.html (from localhost/HarvestLinks161.html)
+02:50:16	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/header_housing.html (from localhost/HarvestLinks161.html)
+02:50:17	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/contents/connector/repair/list/frame_housing.html (from localhost/HarvestLinks161.html)
+02:50:17	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/ewd/em0582e/htmlweb/ewd/intro-wh/intro/index.html (from localhost/HarvestLinks161.html)
+02:56:19	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/rm/rm0582e/htmlweb/rm0582e/MANUAL.HTM/rm0582e/repair2/html/text/javascript (from https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/rm/rm0582e/htmlweb/rm0582e/MANUAL.HTM/rm0582e/repair2/html/frame_rm000000uyv03lx.html)
+03:08:10	Error: 	"Not Found" (404) at link https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/rm/rm0582e/htmlweb/rm0582e/MANUAL.HTM/rm0582e/repair2/html/text/css (from https://manualespurdy.cisdigital.com/Toyota/LandCruiserJul2009/rm/rm0582e/htmlweb/rm0582e/MANUAL.HTM/rm0582e/repair2/html/global.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 33 minutes 54 seconds : 11850 links scanned, 10018 files written (87398045 bytes overall) [89623987 bytes received at 44062 bytes/sec]
+(22 errors, 2 warnings, 0 messages)
